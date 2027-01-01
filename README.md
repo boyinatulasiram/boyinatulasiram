@@ -12,7 +12,7 @@
   <img src="./atelier/languages.a8abce96.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.79fe14c2.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.0ad15f88.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/boyinatulasiram/ISARK-Tracer"><img src="./atelier/repo-1.f4edb18d.svg" width="49%" alt="ISARK-Tracer"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/boyinatulasiram/ResearchPilot"><img src="./atelier/repo-4.366b33aa.svg" width="49%" alt="ResearchPilot"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.20566f55.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.e9d71aa2.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
